@@ -1,0 +1,1874 @@
+{
+"about": "365 Travel tour-proposals project. Restore every path below into the working directory, then follow CLAUDE.md.",
+"files": [
+{
+"path": "CLAUDE.md",
+"bytes": 5534
+},
+{
+"path": "README.md",
+"bytes": 281
+},
+{
+"path": "library.html",
+"bytes": 11913
+},
+{
+"path": "kit/assets/logo.png",
+"bytes": 74577
+},
+{
+"path": "kit/build.py",
+"bytes": 12251
+},
+{
+"path": "kit/fonts/Montserrat-500.ttf",
+"bytes": 180036
+},
+{
+"path": "kit/fonts/Montserrat-600.ttf",
+"bytes": 180584
+},
+{
+"path": "kit/fonts/Montserrat-700.ttf",
+"bytes": 181028
+},
+{
+"path": "kit/fonts/Montserrat-800.ttf",
+"bytes": 183604
+},
+{
+"path": "kit/fonts/Roboto-300.ttf",
+"bytes": 123812
+},
+{
+"path": "kit/fonts/Roboto-400.ttf",
+"bytes": 123720
+},
+{
+"path": "kit/fonts/Roboto-400i.ttf",
+"bytes": 127988
+},
+{
+"path": "kit/fonts/Roboto-500.ttf",
+"bytes": 123904
+},
+{
+"path": "kit/fonts/Roboto-700.ttf",
+"bytes": 124292
+},
+{
+"path": "kit/fonts/f.css",
+"bytes": 2195
+},
+{
+"path": "kit/fonts/fonts.css",
+"bytes": 923
+},
+{
+"path": "kit/prep.py",
+"bytes": 2513
+},
+{
+"path": "kit/render.js",
+"bytes": 1227
+},
+{
+"path": "kit/style.css",
+"bytes": 8981
+},
+{
+"path": "maptool/cc.py",
+"bytes": 799
+},
+{
+"path": "maptool/fixmap.py",
+"bytes": 2586
+},
+{
+"path": "tours/active/REPORT.md",
+"bytes": 6214
+},
+{
+"path": "tours/active/data.py",
+"bytes": 24688
+},
+{
+"path": "tours/active/src/orig.md",
+"bytes": 34920
+},
+{
+"path": "tours/beach/REPORT.md",
+"bytes": 4152
+},
+{
+"path": "tours/beach/data.py",
+"bytes": 19329
+},
+{
+"path": "tours/beach/src/orig.md",
+"bytes": 27729
+},
+{
+"path": "tours/classic/data.py",
+"bytes": 23827
+},
+{
+"path": "tours/classic/src/orig.md",
+"bytes": 31897
+},
+{
+"path": "tours/deep/data.py",
+"bytes": 33168
+},
+{
+"path": "tours/deep/src/orig.md",
+"bytes": 57308
+},
+{
+"path": "tours/discovery/data.py",
+"bytes": 28263
+},
+{
+"path": "tours/discovery/src/orig.md",
+"bytes": 42033
+},
+{
+"path": "tours/family/data.py",
+"bytes": 17370
+},
+{
+"path": "tours/family/src/orig.md",
+"bytes": 22359
+},
+{
+"path": "tours/heritage/data.py",
+"bytes": 25776
+},
+{
+"path": "tours/heritage/src/orig.md",
+"bytes": 33512
+},
+{
+"path": "tours/ichl/data.py",
+"bytes": 16793
+},
+{
+"path": "tours/ichl/src/orig.md",
+"bytes": 23225
+},
+{
+"path": "tours/taste/data.py",
+"bytes": 25978
+},
+{
+"path": "tours/taste/src/orig.md",
+"bytes": 33366
+},
+{
+"path": "output/A-Taste-of-Vietnam-18D17N.pdf",
+"bytes": 3126802
+},
+{
+"path": "output/Deep-in-Indochina-19D18N.pdf",
+"bytes": 3420031
+},
+{
+"path": "output/Indochina-Discovery-19D18N.pdf",
+"bytes": 3301397
+},
+{
+"path": "output/Indochina-Highlights-11D10N.pdf",
+"bytes": 2169755
+},
+{
+"path": "output/Vietnam-Active-16D15N.pdf",
+"bytes": 2516635
+},
+{
+"path": "output/Vietnam-Beach-Holidays-14D13N.pdf",
+"bytes": 2458151
+},
+{
+"path": "output/Vietnam-Classic-15D14N.pdf",
+"bytes": 2798377
+},
+{
+"path": "output/Vietnam-Family-Fun-12D11N.pdf",
+"bytes": 2314039
+},
+{
+"path": "output/Vietnam-Through-Local-Hands-Heritage-Journey-14D13N.pdf",
+"bytes": 2602218
+},
+{
+"path": "tours/active/img/img1.jpg",
+"bytes": 133323
+},
+{
+"path": "tours/active/img/img10.jpg",
+"bytes": 143351
+},
+{
+"path": "tours/active/img/img11.jpg",
+"bytes": 199423
+},
+{
+"path": "tours/active/img/img12.jpg",
+"bytes": 308274
+},
+{
+"path": "tours/active/img/img13.jpg",
+"bytes": 166233
+},
+{
+"path": "tours/active/img/img15.jpg",
+"bytes": 36875
+},
+{
+"path": "tours/active/img/img16.jpg",
+"bytes": 157492
+},
+{
+"path": "tours/active/img/img17.jpg",
+"bytes": 241204
+},
+{
+"path": "tours/active/img/img18.jpg",
+"bytes": 244339
+},
+{
+"path": "tours/active/img/img19.jpg",
+"bytes": 98764
+},
+{
+"path": "tours/active/img/img21.jpg",
+"bytes": 131698
+},
+{
+"path": "tours/active/img/img22.jpg",
+"bytes": 168100
+},
+{
+"path": "tours/active/img/img23.jpg",
+"bytes": 149405
+},
+{
+"path": "tours/active/img/img24.jpg",
+"bytes": 121802
+},
+{
+"path": "tours/active/img/img25.jpg",
+"bytes": 28147
+},
+{
+"path": "tours/active/img/img26.jpg",
+"bytes": 21314
+},
+{
+"path": "tours/active/img/img28.jpg",
+"bytes": 32501
+},
+{
+"path": "tours/active/img/img29.jpg",
+"bytes": 28082
+},
+{
+"path": "tours/active/img/img30.jpg",
+"bytes": 24790
+},
+{
+"path": "tours/active/img/img31.jpg",
+"bytes": 159404
+},
+{
+"path": "tours/active/img/img32.jpg",
+"bytes": 109475
+},
+{
+"path": "tours/active/img/img33.jpg",
+"bytes": 192057
+},
+{
+"path": "tours/active/img/img34.jpg",
+"bytes": 234025
+},
+{
+"path": "tours/active/img/img35.jpg",
+"bytes": 207569
+},
+{
+"path": "tours/active/img/img36.jpg",
+"bytes": 202312
+},
+{
+"path": "tours/active/img/img37.jpg",
+"bytes": 117498
+},
+{
+"path": "tours/active/img/img38.jpg",
+"bytes": 165669
+},
+{
+"path": "tours/active/img/img39.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/active/img/img40.jpg",
+"bytes": 27846
+},
+{
+"path": "tours/active/img/img41.jpg",
+"bytes": 26212
+},
+{
+"path": "tours/active/img/img42.jpg",
+"bytes": 28454
+},
+{
+"path": "tours/active/img/img43.jpg",
+"bytes": 20908
+},
+{
+"path": "tours/active/img/img44.jpg",
+"bytes": 28881
+},
+{
+"path": "tours/active/img/img45.jpg",
+"bytes": 21442
+},
+{
+"path": "tours/active/img/img46.jpg",
+"bytes": 158679
+},
+{
+"path": "tours/active/img/img47.jpg",
+"bytes": 234047
+},
+{
+"path": "tours/active/img/img48.jpg",
+"bytes": 225525
+},
+{
+"path": "tours/active/img/img49.jpg",
+"bytes": 146005
+},
+{
+"path": "tours/active/img/img50.jpg",
+"bytes": 180777
+},
+{
+"path": "tours/active/img/img6.png",
+"bytes": 172320
+},
+{
+"path": "tours/active/img/img7.jpg",
+"bytes": 131375
+},
+{
+"path": "tours/active/img/img8.jpg",
+"bytes": 134771
+},
+{
+"path": "tours/active/img/img9.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/active/img/wm_cua_dai_beach.jpg",
+"bytes": 260194
+},
+{
+"path": "tours/active/img/wm_puluong_bamboo_raft.jpg",
+"bytes": 184626
+},
+{
+"path": "tours/active/img/wm_tam_coc_bicycle.jpg",
+"bytes": 177587
+},
+{
+"path": "tours/active/img/wm_tu_lan_cave.jpg",
+"bytes": 217311
+},
+{
+"path": "tours/beach/img/img1.jpg",
+"bytes": 129400
+},
+{
+"path": "tours/beach/img/img10.jpg",
+"bytes": 206548
+},
+{
+"path": "tours/beach/img/img11.jpg",
+"bytes": 219049
+},
+{
+"path": "tours/beach/img/img12.jpg",
+"bytes": 198246
+},
+{
+"path": "tours/beach/img/img13.jpg",
+"bytes": 178595
+},
+{
+"path": "tours/beach/img/img14.jpg",
+"bytes": 160954
+},
+{
+"path": "tours/beach/img/img15.jpg",
+"bytes": 90334
+},
+{
+"path": "tours/beach/img/img16.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/beach/img/img17.jpg",
+"bytes": 180777
+},
+{
+"path": "tours/beach/img/img18.jpg",
+"bytes": 158679
+},
+{
+"path": "tours/beach/img/img19.jpg",
+"bytes": 106396
+},
+{
+"path": "tours/beach/img/img2.jpg",
+"bytes": 159134
+},
+{
+"path": "tours/beach/img/img20.jpg",
+"bytes": 167580
+},
+{
+"path": "tours/beach/img/img21.jpg",
+"bytes": 189577
+},
+{
+"path": "tours/beach/img/img22.jpg",
+"bytes": 125283
+},
+{
+"path": "tours/beach/img/img23.jpg",
+"bytes": 114677
+},
+{
+"path": "tours/beach/img/img24.jpg",
+"bytes": 234047
+},
+{
+"path": "tours/beach/img/img25.jpg",
+"bytes": 146005
+},
+{
+"path": "tours/beach/img/img26.jpg",
+"bytes": 147087
+},
+{
+"path": "tours/beach/img/img27.jpg",
+"bytes": 223539
+},
+{
+"path": "tours/beach/img/img28.jpg",
+"bytes": 147827
+},
+{
+"path": "tours/beach/img/img29.jpg",
+"bytes": 113690
+},
+{
+"path": "tours/beach/img/img30.jpg",
+"bytes": 196502
+},
+{
+"path": "tours/beach/img/img31.jpg",
+"bytes": 132184
+},
+{
+"path": "tours/beach/img/img32.jpg",
+"bytes": 149477
+},
+{
+"path": "tours/beach/img/img33.jpg",
+"bytes": 198517
+},
+{
+"path": "tours/beach/img/img34.jpg",
+"bytes": 171927
+},
+{
+"path": "tours/beach/img/img35.jpg",
+"bytes": 134648
+},
+{
+"path": "tours/beach/img/img36.jpg",
+"bytes": 212786
+},
+{
+"path": "tours/beach/img/img37.jpg",
+"bytes": 278925
+},
+{
+"path": "tours/beach/img/img38.jpg",
+"bytes": 182259
+},
+{
+"path": "tours/beach/img/img39.jpg",
+"bytes": 106495
+},
+{
+"path": "tours/beach/img/img40.jpg",
+"bytes": 180813
+},
+{
+"path": "tours/beach/img/img41.jpg",
+"bytes": 125369
+},
+{
+"path": "tours/beach/img/img42.jpg",
+"bytes": 177789
+},
+{
+"path": "tours/beach/img/img44.jpg",
+"bytes": 178268
+},
+{
+"path": "tours/beach/img/img45.jpg",
+"bytes": 117690
+},
+{
+"path": "tours/beach/img/img6.png",
+"bytes": 185499
+},
+{
+"path": "tours/beach/img/img7.jpg",
+"bytes": 133701
+},
+{
+"path": "tours/beach/img/img8.jpg",
+"bytes": 281530
+},
+{
+"path": "tours/beach/img/img9.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/beach/img/wm_phu_quoc_sunset.jpg",
+"bytes": 228791
+},
+{
+"path": "tours/classic/img/img1.jpg",
+"bytes": 236450
+},
+{
+"path": "tours/classic/img/img10.jpg",
+"bytes": 157281
+},
+{
+"path": "tours/classic/img/img11.jpg",
+"bytes": 220133
+},
+{
+"path": "tours/classic/img/img12.jpg",
+"bytes": 155416
+},
+{
+"path": "tours/classic/img/img13.jpg",
+"bytes": 134771
+},
+{
+"path": "tours/classic/img/img14.jpg",
+"bytes": 175208
+},
+{
+"path": "tours/classic/img/img15.jpg",
+"bytes": 145868
+},
+{
+"path": "tours/classic/img/img16.jpg",
+"bytes": 272187
+},
+{
+"path": "tours/classic/img/img17.jpg",
+"bytes": 237270
+},
+{
+"path": "tours/classic/img/img18.jpg",
+"bytes": 157262
+},
+{
+"path": "tours/classic/img/img19.jpg",
+"bytes": 221581
+},
+{
+"path": "tours/classic/img/img2.jpg",
+"bytes": 215623
+},
+{
+"path": "tours/classic/img/img20.jpg",
+"bytes": 193338
+},
+{
+"path": "tours/classic/img/img21.jpg",
+"bytes": 194482
+},
+{
+"path": "tours/classic/img/img23.jpg",
+"bytes": 218346
+},
+{
+"path": "tours/classic/img/img24.jpg",
+"bytes": 197520
+},
+{
+"path": "tours/classic/img/img25.jpg",
+"bytes": 102470
+},
+{
+"path": "tours/classic/img/img26.jpg",
+"bytes": 197591
+},
+{
+"path": "tours/classic/img/img27.jpg",
+"bytes": 144558
+},
+{
+"path": "tours/classic/img/img28.jpg",
+"bytes": 24377
+},
+{
+"path": "tours/classic/img/img29.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/classic/img/img31.jpg",
+"bytes": 191539
+},
+{
+"path": "tours/classic/img/img32.jpg",
+"bytes": 197380
+},
+{
+"path": "tours/classic/img/img33.jpg",
+"bytes": 241673
+},
+{
+"path": "tours/classic/img/img34.jpg",
+"bytes": 165669
+},
+{
+"path": "tours/classic/img/img36.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/classic/img/img37.jpg",
+"bytes": 229835
+},
+{
+"path": "tours/classic/img/img38.jpg",
+"bytes": 157357
+},
+{
+"path": "tours/classic/img/img39.jpg",
+"bytes": 131622
+},
+{
+"path": "tours/classic/img/img40.jpg",
+"bytes": 125283
+},
+{
+"path": "tours/classic/img/img41.jpg",
+"bytes": 155670
+},
+{
+"path": "tours/classic/img/img42.jpg",
+"bytes": 234047
+},
+{
+"path": "tours/classic/img/img43.jpg",
+"bytes": 121929
+},
+{
+"path": "tours/classic/img/img44.jpg",
+"bytes": 133104
+},
+{
+"path": "tours/classic/img/img45.jpg",
+"bytes": 195737
+},
+{
+"path": "tours/classic/img/img46.jpg",
+"bytes": 170866
+},
+{
+"path": "tours/classic/img/img47.jpg",
+"bytes": 214005
+},
+{
+"path": "tours/classic/img/img48.jpg",
+"bytes": 253799
+},
+{
+"path": "tours/classic/img/img6.png",
+"bytes": 180112
+},
+{
+"path": "tours/classic/img/img7.jpg",
+"bytes": 147485
+},
+{
+"path": "tours/classic/img/img8.jpg",
+"bytes": 281530
+},
+{
+"path": "tours/classic/img/img9.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/classic/img/wm_haivan_gate2.jpg",
+"bytes": 262754
+},
+{
+"path": "tours/classic/img/wm_mh_Valley11.jpg",
+"bytes": 135363
+},
+{
+"path": "tours/classic/img/wm_truongtien_night.jpg",
+"bytes": 116424
+},
+{
+"path": "tours/deep/img/img1.jpg",
+"bytes": 147701
+},
+{
+"path": "tours/deep/img/img10.jpg",
+"bytes": 132789
+},
+{
+"path": "tours/deep/img/img11.jpg",
+"bytes": 157039
+},
+{
+"path": "tours/deep/img/img12.jpg",
+"bytes": 240597
+},
+{
+"path": "tours/deep/img/img13.jpg",
+"bytes": 228159
+},
+{
+"path": "tours/deep/img/img15.jpg",
+"bytes": 24073
+},
+{
+"path": "tours/deep/img/img16.jpg",
+"bytes": 67189
+},
+{
+"path": "tours/deep/img/img17.jpg",
+"bytes": 43492
+},
+{
+"path": "tours/deep/img/img18.jpg",
+"bytes": 44276
+},
+{
+"path": "tours/deep/img/img19.jpg",
+"bytes": 193736
+},
+{
+"path": "tours/deep/img/img2.jpg",
+"bytes": 192775
+},
+{
+"path": "tours/deep/img/img22.jpg",
+"bytes": 165882
+},
+{
+"path": "tours/deep/img/img23.jpg",
+"bytes": 215082
+},
+{
+"path": "tours/deep/img/img25.jpg",
+"bytes": 248480
+},
+{
+"path": "tours/deep/img/img26.jpg",
+"bytes": 150953
+},
+{
+"path": "tours/deep/img/img27.jpg",
+"bytes": 213891
+},
+{
+"path": "tours/deep/img/img28.jpg",
+"bytes": 159133
+},
+{
+"path": "tours/deep/img/img29.jpg",
+"bytes": 187381
+},
+{
+"path": "tours/deep/img/img3.jpg",
+"bytes": 85075
+},
+{
+"path": "tours/deep/img/img30.jpg",
+"bytes": 88688
+},
+{
+"path": "tours/deep/img/img31.jpg",
+"bytes": 160385
+},
+{
+"path": "tours/deep/img/img32.jpg",
+"bytes": 143052
+},
+{
+"path": "tours/deep/img/img33.jpg",
+"bytes": 114188
+},
+{
+"path": "tours/deep/img/img34.jpg",
+"bytes": 222523
+},
+{
+"path": "tours/deep/img/img35.jpg",
+"bytes": 148146
+},
+{
+"path": "tours/deep/img/img36.jpg",
+"bytes": 187479
+},
+{
+"path": "tours/deep/img/img37.jpg",
+"bytes": 199497
+},
+{
+"path": "tours/deep/img/img38.jpg",
+"bytes": 93866
+},
+{
+"path": "tours/deep/img/img39.jpg",
+"bytes": 187637
+},
+{
+"path": "tours/deep/img/img40.jpg",
+"bytes": 99876
+},
+{
+"path": "tours/deep/img/img41.jpg",
+"bytes": 222600
+},
+{
+"path": "tours/deep/img/img42.jpg",
+"bytes": 141403
+},
+{
+"path": "tours/deep/img/img43.jpg",
+"bytes": 237293
+},
+{
+"path": "tours/deep/img/img44.jpg",
+"bytes": 210888
+},
+{
+"path": "tours/deep/img/img45.jpg",
+"bytes": 202608
+},
+{
+"path": "tours/deep/img/img46.jpg",
+"bytes": 197361
+},
+{
+"path": "tours/deep/img/img47.jpg",
+"bytes": 124872
+},
+{
+"path": "tours/deep/img/img48.jpg",
+"bytes": 240449
+},
+{
+"path": "tours/deep/img/img49.jpg",
+"bytes": 155033
+},
+{
+"path": "tours/deep/img/img50.jpg",
+"bytes": 225705
+},
+{
+"path": "tours/deep/img/img51.jpg",
+"bytes": 139801
+},
+{
+"path": "tours/deep/img/img52.jpg",
+"bytes": 153281
+},
+{
+"path": "tours/deep/img/img53.jpg",
+"bytes": 209715
+},
+{
+"path": "tours/deep/img/img54.jpg",
+"bytes": 144138
+},
+{
+"path": "tours/deep/img/img55.jpg",
+"bytes": 187313
+},
+{
+"path": "tours/deep/img/img56.jpg",
+"bytes": 189292
+},
+{
+"path": "tours/deep/img/img57.jpg",
+"bytes": 152553
+},
+{
+"path": "tours/deep/img/img7.jpg",
+"bytes": 179884
+},
+{
+"path": "tours/deep/img/img8.jpg",
+"bytes": 193478
+},
+{
+"path": "tours/deep/img/img9.jpg",
+"bytes": 167152
+},
+{
+"path": "tours/deep/img/map_fixed.png",
+"bytes": 316732
+},
+{
+"path": "tours/deep/img/wm_khun_tan.jpg",
+"bytes": 184053
+},
+{
+"path": "tours/deep/img/wm_nan_river.jpg",
+"bytes": 206333
+},
+{
+"path": "tours/deep/img/wm_phra_singh.jpg",
+"bytes": 189651
+},
+{
+"path": "tours/deep/img/wm_pp_independence.jpg",
+"bytes": 156157
+},
+{
+"path": "tours/deep/img/wm_pp_skyline.jpg",
+"bytes": 223135
+},
+{
+"path": "tours/deep/img/wm_wat_phnom.jpg",
+"bytes": 255478
+},
+{
+"path": "tours/deep/img/wm_wiang_kum_kam.jpg",
+"bytes": 188127
+},
+{
+"path": "tours/discovery/img/img1.jpg",
+"bytes": 142886
+},
+{
+"path": "tours/discovery/img/img10.jpg",
+"bytes": 175370
+},
+{
+"path": "tours/discovery/img/img11.jpg",
+"bytes": 93297
+},
+{
+"path": "tours/discovery/img/img12.jpg",
+"bytes": 167829
+},
+{
+"path": "tours/discovery/img/img13.jpg",
+"bytes": 122180
+},
+{
+"path": "tours/discovery/img/img14.jpg",
+"bytes": 169566
+},
+{
+"path": "tours/discovery/img/img15.jpg",
+"bytes": 250870
+},
+{
+"path": "tours/discovery/img/img16.jpg",
+"bytes": 191164
+},
+{
+"path": "tours/discovery/img/img17.jpg",
+"bytes": 205792
+},
+{
+"path": "tours/discovery/img/img18.jpg",
+"bytes": 243017
+},
+{
+"path": "tours/discovery/img/img19.jpg",
+"bytes": 149070
+},
+{
+"path": "tours/discovery/img/img2.jpg",
+"bytes": 155979
+},
+{
+"path": "tours/discovery/img/img20.jpg",
+"bytes": 154227
+},
+{
+"path": "tours/discovery/img/img21.jpg",
+"bytes": 209715
+},
+{
+"path": "tours/discovery/img/img22.jpg",
+"bytes": 178430
+},
+{
+"path": "tours/discovery/img/img23.jpg",
+"bytes": 195589
+},
+{
+"path": "tours/discovery/img/img24.jpg",
+"bytes": 175589
+},
+{
+"path": "tours/discovery/img/img25.jpg",
+"bytes": 161342
+},
+{
+"path": "tours/discovery/img/img26.jpg",
+"bytes": 176000
+},
+{
+"path": "tours/discovery/img/img27.jpg",
+"bytes": 188636
+},
+{
+"path": "tours/discovery/img/img28.jpg",
+"bytes": 174469
+},
+{
+"path": "tours/discovery/img/img29.jpg",
+"bytes": 195695
+},
+{
+"path": "tours/discovery/img/img30.jpg",
+"bytes": 207112
+},
+{
+"path": "tours/discovery/img/img31.jpg",
+"bytes": 131375
+},
+{
+"path": "tours/discovery/img/img32.jpg",
+"bytes": 281530
+},
+{
+"path": "tours/discovery/img/img33.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/discovery/img/img34.jpg",
+"bytes": 157281
+},
+{
+"path": "tours/discovery/img/img35.jpg",
+"bytes": 210233
+},
+{
+"path": "tours/discovery/img/img36.jpg",
+"bytes": 220133
+},
+{
+"path": "tours/discovery/img/img37.jpg",
+"bytes": 131952
+},
+{
+"path": "tours/discovery/img/img38.jpg",
+"bytes": 194529
+},
+{
+"path": "tours/discovery/img/img39.jpg",
+"bytes": 121836
+},
+{
+"path": "tours/discovery/img/img41.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/discovery/img/img42.jpg",
+"bytes": 66652
+},
+{
+"path": "tours/discovery/img/img43.jpg",
+"bytes": 169746
+},
+{
+"path": "tours/discovery/img/img44.jpg",
+"bytes": 180910
+},
+{
+"path": "tours/discovery/img/img45.jpg",
+"bytes": 206897
+},
+{
+"path": "tours/discovery/img/img46.jpg",
+"bytes": 151884
+},
+{
+"path": "tours/discovery/img/img47.jpg",
+"bytes": 117498
+},
+{
+"path": "tours/discovery/img/img48.jpg",
+"bytes": 180777
+},
+{
+"path": "tours/discovery/img/img49.jpg",
+"bytes": 225051
+},
+{
+"path": "tours/discovery/img/img50.jpg",
+"bytes": 146005
+},
+{
+"path": "tours/discovery/img/img51.jpg",
+"bytes": 131622
+},
+{
+"path": "tours/discovery/img/img52.jpg",
+"bytes": 196502
+},
+{
+"path": "tours/discovery/img/img54.jpg",
+"bytes": 113690
+},
+{
+"path": "tours/discovery/img/img55.jpg",
+"bytes": 154839
+},
+{
+"path": "tours/discovery/img/img56.jpg",
+"bytes": 123091
+},
+{
+"path": "tours/discovery/img/img57.jpg",
+"bytes": 253799
+},
+{
+"path": "tours/discovery/img/img58.jpg",
+"bytes": 171927
+},
+{
+"path": "tours/discovery/img/img59.jpg",
+"bytes": 112695
+},
+{
+"path": "tours/discovery/img/img60.jpg",
+"bytes": 212786
+},
+{
+"path": "tours/discovery/img/img8.jpg",
+"bytes": 232568
+},
+{
+"path": "tours/discovery/img/img9.jpg",
+"bytes": 171281
+},
+{
+"path": "tours/discovery/img/route_map.png",
+"bytes": 256503
+},
+{
+"path": "tours/discovery/img/saigon_post_office.jpg",
+"bytes": 182374
+},
+{
+"path": "tours/discovery/img/wm_pp_riverside.jpg",
+"bytes": 157377
+},
+{
+"path": "tours/discovery/img/wm_truongtien_night.jpg",
+"bytes": 116424
+},
+{
+"path": "tours/family/img/img1.jpg",
+"bytes": 157458
+},
+{
+"path": "tours/family/img/img10.jpg",
+"bytes": 186283
+},
+{
+"path": "tours/family/img/img11.jpg",
+"bytes": 214456
+},
+{
+"path": "tours/family/img/img12.jpg",
+"bytes": 105111
+},
+{
+"path": "tours/family/img/img13.jpg",
+"bytes": 186568
+},
+{
+"path": "tours/family/img/img14.jpg",
+"bytes": 236210
+},
+{
+"path": "tours/family/img/img15.jpg",
+"bytes": 238808
+},
+{
+"path": "tours/family/img/img16.jpg",
+"bytes": 169760
+},
+{
+"path": "tours/family/img/img17.jpg",
+"bytes": 222592
+},
+{
+"path": "tours/family/img/img18.jpg",
+"bytes": 119872
+},
+{
+"path": "tours/family/img/img19.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/family/img/img20.jpg",
+"bytes": 197764
+},
+{
+"path": "tours/family/img/img21.jpg",
+"bytes": 234047
+},
+{
+"path": "tours/family/img/img22.jpg",
+"bytes": 205295
+},
+{
+"path": "tours/family/img/img23.jpg",
+"bytes": 150660
+},
+{
+"path": "tours/family/img/img24.jpg",
+"bytes": 122643
+},
+{
+"path": "tours/family/img/img25.jpg",
+"bytes": 194688
+},
+{
+"path": "tours/family/img/img27.jpg",
+"bytes": 210533
+},
+{
+"path": "tours/family/img/img28.jpg",
+"bytes": 147827
+},
+{
+"path": "tours/family/img/img29.jpg",
+"bytes": 113690
+},
+{
+"path": "tours/family/img/img30.jpg",
+"bytes": 165843
+},
+{
+"path": "tours/family/img/img31.jpg",
+"bytes": 247796
+},
+{
+"path": "tours/family/img/img32.jpg",
+"bytes": 214608
+},
+{
+"path": "tours/family/img/img33.jpg",
+"bytes": 213465
+},
+{
+"path": "tours/family/img/img34.jpg",
+"bytes": 188826
+},
+{
+"path": "tours/family/img/img35.jpg",
+"bytes": 113336
+},
+{
+"path": "tours/family/img/img36.jpg",
+"bytes": 212786
+},
+{
+"path": "tours/family/img/img37.jpg",
+"bytes": 244068
+},
+{
+"path": "tours/family/img/img6.png",
+"bytes": 171164
+},
+{
+"path": "tours/family/img/img7.jpg",
+"bytes": 308274
+},
+{
+"path": "tours/family/img/img8.jpg",
+"bytes": 219535
+},
+{
+"path": "tours/family/img/img9.jpg",
+"bytes": 133701
+},
+{
+"path": "tours/family/img/wm_an-binh-lane.jpg",
+"bytes": 232823
+},
+{
+"path": "tours/family/img/wm_my-thuan-bridge.jpg",
+"bytes": 170893
+},
+{
+"path": "tours/family/img/wm_vietnamese-coriander.jpg",
+"bytes": 173923
+},
+{
+"path": "tours/heritage/img/img1.jpg",
+"bytes": 176367
+},
+{
+"path": "tours/heritage/img/img10.jpg",
+"bytes": 116972
+},
+{
+"path": "tours/heritage/img/img11.jpg",
+"bytes": 259021
+},
+{
+"path": "tours/heritage/img/img12.jpg",
+"bytes": 234075
+},
+{
+"path": "tours/heritage/img/img13.jpg",
+"bytes": 35548
+},
+{
+"path": "tours/heritage/img/img14.jpg",
+"bytes": 37505
+},
+{
+"path": "tours/heritage/img/img15.jpg",
+"bytes": 28756
+},
+{
+"path": "tours/heritage/img/img16.jpg",
+"bytes": 153987
+},
+{
+"path": "tours/heritage/img/img17.jpg",
+"bytes": 42630
+},
+{
+"path": "tours/heritage/img/img18.jpg",
+"bytes": 200338
+},
+{
+"path": "tours/heritage/img/img19.jpg",
+"bytes": 21240
+},
+{
+"path": "tours/heritage/img/img2.jpg",
+"bytes": 223433
+},
+{
+"path": "tours/heritage/img/img20.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/heritage/img/img22.jpg",
+"bytes": 140818
+},
+{
+"path": "tours/heritage/img/img23.jpg",
+"bytes": 232532
+},
+{
+"path": "tours/heritage/img/img24.jpg",
+"bytes": 202312
+},
+{
+"path": "tours/heritage/img/img25.jpg",
+"bytes": 254149
+},
+{
+"path": "tours/heritage/img/img26.jpg",
+"bytes": 23434
+},
+{
+"path": "tours/heritage/img/img28.jpg",
+"bytes": 151884
+},
+{
+"path": "tours/heritage/img/img29.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/heritage/img/img30.jpg",
+"bytes": 180777
+},
+{
+"path": "tours/heritage/img/img31.jpg",
+"bytes": 146005
+},
+{
+"path": "tours/heritage/img/img32.jpg",
+"bytes": 158314
+},
+{
+"path": "tours/heritage/img/img34.jpg",
+"bytes": 106396
+},
+{
+"path": "tours/heritage/img/img35.jpg",
+"bytes": 122643
+},
+{
+"path": "tours/heritage/img/img36.jpg",
+"bytes": 150660
+},
+{
+"path": "tours/heritage/img/img37.jpg",
+"bytes": 145817
+},
+{
+"path": "tours/heritage/img/img38.jpg",
+"bytes": 195737
+},
+{
+"path": "tours/heritage/img/img39.jpg",
+"bytes": 147827
+},
+{
+"path": "tours/heritage/img/img41.jpg",
+"bytes": 156507
+},
+{
+"path": "tours/heritage/img/img42.jpg",
+"bytes": 123091
+},
+{
+"path": "tours/heritage/img/img43.jpg",
+"bytes": 188826
+},
+{
+"path": "tours/heritage/img/img44.jpg",
+"bytes": 92920
+},
+{
+"path": "tours/heritage/img/img45.jpg",
+"bytes": 89839
+},
+{
+"path": "tours/heritage/img/img6.png",
+"bytes": 178832
+},
+{
+"path": "tours/heritage/img/img7.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/heritage/img/img8.jpg",
+"bytes": 185505
+},
+{
+"path": "tours/heritage/img/img9.jpg",
+"bytes": 197520
+},
+{
+"path": "tours/heritage/img/wm_banh_xeo.jpg",
+"bytes": 129399
+},
+{
+"path": "tours/heritage/img/wm_cu_chi_entry.jpg",
+"bytes": 302747
+},
+{
+"path": "tours/heritage/img/wm_kim_bong_carver.jpg",
+"bytes": 188875
+},
+{
+"path": "tours/heritage/img/wm_long_bien_bridge.jpg",
+"bytes": 219893
+},
+{
+"path": "tours/heritage/img/wm_mang_thit_kilns.jpg",
+"bytes": 192904
+},
+{
+"path": "tours/heritage/img/wm_phuoc_tich_house.jpg",
+"bytes": 339330
+},
+{
+"path": "tours/heritage/img/wm_truong_tien_bridge.jpg",
+"bytes": 116424
+},
+{
+"path": "tours/heritage/img/wm_vinh_long_kiln.jpg",
+"bytes": 177524
+},
+{
+"path": "tours/ichl/img/img1.jpg",
+"bytes": 196179
+},
+{
+"path": "tours/ichl/img/img10.jpg",
+"bytes": 175226
+},
+{
+"path": "tours/ichl/img/img11.jpg",
+"bytes": 150311
+},
+{
+"path": "tours/ichl/img/img12.jpg",
+"bytes": 266931
+},
+{
+"path": "tours/ichl/img/img13.jpg",
+"bytes": 155342
+},
+{
+"path": "tours/ichl/img/img14.jpg",
+"bytes": 146770
+},
+{
+"path": "tours/ichl/img/img15.jpg",
+"bytes": 180676
+},
+{
+"path": "tours/ichl/img/img16.jpg",
+"bytes": 195589
+},
+{
+"path": "tours/ichl/img/img17.jpg",
+"bytes": 175589
+},
+{
+"path": "tours/ichl/img/img18.jpg",
+"bytes": 178430
+},
+{
+"path": "tours/ichl/img/img19.jpg",
+"bytes": 117952
+},
+{
+"path": "tours/ichl/img/img2.jpg",
+"bytes": 187762
+},
+{
+"path": "tours/ichl/img/img20.jpg",
+"bytes": 214783
+},
+{
+"path": "tours/ichl/img/img21.jpg",
+"bytes": 175764
+},
+{
+"path": "tours/ichl/img/img22.jpg",
+"bytes": 161459
+},
+{
+"path": "tours/ichl/img/img23.jpg",
+"bytes": 185148
+},
+{
+"path": "tours/ichl/img/img25.jpg",
+"bytes": 147485
+},
+{
+"path": "tours/ichl/img/img26.jpg",
+"bytes": 164300
+},
+{
+"path": "tours/ichl/img/img27.jpg",
+"bytes": 203777
+},
+{
+"path": "tours/ichl/img/img28.jpg",
+"bytes": 236210
+},
+{
+"path": "tours/ichl/img/img29.jpg",
+"bytes": 252184
+},
+{
+"path": "tours/ichl/img/img30.jpg",
+"bytes": 177273
+},
+{
+"path": "tours/ichl/img/img31.jpg",
+"bytes": 126575
+},
+{
+"path": "tours/ichl/img/img32.jpg",
+"bytes": 178595
+},
+{
+"path": "tours/ichl/img/img33.jpg",
+"bytes": 112672
+},
+{
+"path": "tours/ichl/img/img34.jpg",
+"bytes": 76286
+},
+{
+"path": "tours/ichl/img/img35.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/ichl/img/img6.png",
+"bytes": 227946
+},
+{
+"path": "tours/ichl/img/img7.jpg",
+"bytes": 122180
+},
+{
+"path": "tours/ichl/img/img8.jpg",
+"bytes": 169566
+},
+{
+"path": "tours/ichl/img/img9.jpg",
+"bytes": 265323
+},
+{
+"path": "tours/ichl/img/wm_hanoi_old_quarter.jpg",
+"bytes": 221233
+},
+{
+"path": "tours/ichl/img/wm_mekong_boat_xang_hai.jpg",
+"bytes": 244103
+},
+{
+"path": "tours/taste/img/img1.jpg",
+"bytes": 113094
+},
+{
+"path": "tours/taste/img/img10.jpg",
+"bytes": 209002
+},
+{
+"path": "tours/taste/img/img11.jpg",
+"bytes": 134771
+},
+{
+"path": "tours/taste/img/img12.jpg",
+"bytes": 214456
+},
+{
+"path": "tours/taste/img/img13.jpg",
+"bytes": 200253
+},
+{
+"path": "tours/taste/img/img14.jpg",
+"bytes": 227247
+},
+{
+"path": "tours/taste/img/img15.jpg",
+"bytes": 105111
+},
+{
+"path": "tours/taste/img/img16.jpg",
+"bytes": 246085
+},
+{
+"path": "tours/taste/img/img17.jpg",
+"bytes": 285310
+},
+{
+"path": "tours/taste/img/img18.jpg",
+"bytes": 155275
+},
+{
+"path": "tours/taste/img/img19.jpg",
+"bytes": 126575
+},
+{
+"path": "tours/taste/img/img2.jpg",
+"bytes": 202789
+},
+{
+"path": "tours/taste/img/img20.jpg",
+"bytes": 197591
+},
+{
+"path": "tours/taste/img/img21.jpg",
+"bytes": 124963
+},
+{
+"path": "tours/taste/img/img22.jpg",
+"bytes": 21240
+},
+{
+"path": "tours/taste/img/img23.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/taste/img/img24.jpg",
+"bytes": 186615
+},
+{
+"path": "tours/taste/img/img25.jpg",
+"bytes": 140818
+},
+{
+"path": "tours/taste/img/img26.jpg",
+"bytes": 232532
+},
+{
+"path": "tours/taste/img/img27.jpg",
+"bytes": 254149
+},
+{
+"path": "tours/taste/img/img28.jpg",
+"bytes": 165669
+},
+{
+"path": "tours/taste/img/img29.jpg",
+"bytes": 158679
+},
+{
+"path": "tours/taste/img/img30.jpg",
+"bytes": 114554
+},
+{
+"path": "tours/taste/img/img31.jpg",
+"bytes": 106396
+},
+{
+"path": "tours/taste/img/img32.jpg",
+"bytes": 118717
+},
+{
+"path": "tours/taste/img/img33.jpg",
+"bytes": 166421
+},
+{
+"path": "tours/taste/img/img34.jpg",
+"bytes": 145817
+},
+{
+"path": "tours/taste/img/img35.jpg",
+"bytes": 133104
+},
+{
+"path": "tours/taste/img/img36.jpg",
+"bytes": 195737
+},
+{
+"path": "tours/taste/img/img37.jpg",
+"bytes": 190041
+},
+{
+"path": "tours/taste/img/img38.jpg",
+"bytes": 148636
+},
+{
+"path": "tours/taste/img/img39.jpg",
+"bytes": 182374
+},
+{
+"path": "tours/taste/img/img40.jpg",
+"bytes": 63454
+},
+{
+"path": "tours/taste/img/img41.jpg",
+"bytes": 109545
+},
+{
+"path": "tours/taste/img/img42.jpg",
+"bytes": 94073
+},
+{
+"path": "tours/taste/img/img43.jpg",
+"bytes": 188826
+},
+{
+"path": "tours/taste/img/img44.jpg",
+"bytes": 113336
+},
+{
+"path": "tours/taste/img/img45.jpg",
+"bytes": 212786
+},
+{
+"path": "tours/taste/img/img46.jpg",
+"bytes": 244068
+},
+{
+"path": "tours/taste/img/img47.jpg",
+"bytes": 27291
+},
+{
+"path": "tours/taste/img/img48.jpg",
+"bytes": 22216
+},
+{
+"path": "tours/taste/img/img49.jpg",
+"bytes": 201303
+},
+{
+"path": "tours/taste/img/img50.jpg",
+"bytes": 240241
+},
+{
+"path": "tours/taste/img/img51.jpg",
+"bytes": 135778
+},
+{
+"path": "tours/taste/img/img52.jpg",
+"bytes": 231477
+},
+{
+"path": "tours/taste/img/img53.jpg",
+"bytes": 180813
+},
+{
+"path": "tours/taste/img/img54.jpg",
+"bytes": 123455
+},
+{
+"path": "tours/taste/img/img55.jpg",
+"bytes": 182259
+},
+{
+"path": "tours/taste/img/img56.jpg",
+"bytes": 106495
+},
+{
+"path": "tours/taste/img/img57.jpg",
+"bytes": 278925
+},
+{
+"path": "tours/taste/img/img6.png",
+"bytes": 187955
+},
+{
+"path": "tours/taste/img/img7.jpg",
+"bytes": 198246
+},
+{
+"path": "tours/taste/img/img8.jpg",
+"bytes": 246909
+},
+{
+"path": "tours/taste/img/img9.jpg",
+"bytes": 281530
+}
+],
+"note": ".gitignore is not stored; recreate it from CLAUDE.md conventions (ignore tours/*/_opt/, tours/*/cover.*, tours/*/body.*, __pycache__/)."
+}
