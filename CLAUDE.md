@@ -33,7 +33,7 @@ python3 kit/build.py tours/<key>        # -> output/<TOUR["file"]>.pdf
 4. **Nhà thờ Đức Bà Sài Gòn:** luôn ghi "(exterior visit, subject to restoration progress)".
 5. **Ảnh:** trong cùng một ngày không được có ảnh trùng hoặc gần trùng. Ảnh phải khớp nội dung ngày. Ảnh thay lấy từ Wikimedia Commons, chỉ dùng giấy phép CC0/PD/CC BY/CC BY-SA, và ghi tác giả vào `PHOTO_CREDITS`.
 6. **Branding** theo file báo giá mẫu của 365 Travel: tiêu đề Montserrat, chữ thân Roboto, cam đất #BF673A, điểm nhấn vàng #F7A600, logo 365travel.
-7. **Giá:** GBP, net/người. Tour Family và các tour Indochina bắt đầu từ nhóm 3–4 khách (đúng như vậy). Chênh lệch phụ thu phòng đơn giữa 2 mùa là bình thường, vì mùa cao/thấp điểm mỗi nước khác nhau.
+7. **Giá:** net/người, **giữ đúng tiền tệ của file gốc**. Mặc định GBP; tour nào báo giá tiền khác (ví dụ vncam: USD) thì đặt `CURRENCY_SYMBOL`/`CURRENCY_CODE`/`PRICE_NOTE` trong `data.py` của tour đó. Tiền tệ mới chỉ được **thêm** theo từng tour: không xoá, không đổi mặc định GBP, không quy đổi giá của các tour khác. Tour Family và các tour Indochina bắt đầu từ nhóm 3–4 khách (đúng như vậy). Chênh lệch phụ thu phòng đơn giữa 2 mùa là bình thường, vì mùa cao/thấp điểm mỗi nước khác nhau.
 8. Bảng **Route & transfers** là số ước lượng (trừ chỗ lấy từ file gốc). Luôn ghi rõ là "indicative".
 
 ## Câu hỏi còn mở (chờ người dùng trả lời – cập nhật khi đã chốt)
