@@ -63,13 +63,13 @@ button.copy{justify-self:start;font:600 13px/1 var(--display);background:transpa
   <section class="panel">
     <h2>Làm tiếp trên phiên Claude Code mới</h2>
     <ol>
-      <li>Mở một phiên Claude Code mới (claude.ai/code).</li>
-      <li>Dán đoạn dưới đây, kèm đường link của trang này (nút Share → Copy link).</li>
-      <li>Claude sẽ khôi phục dự án, đọc quy tắc trong <code>CLAUDE.md</code> và làm tiếp. Sửa xong, Claude cập nhật lại trang này.</li>
+      <li>Mở một phiên Claude Code mới (claude.ai/code hoặc phần Code trong ứng dụng Claude trên máy tính) và chọn kho <b>thuyvu298/tour-proposals-365</b>.</li>
+      <li>Claude tự đọc <code>CLAUDE.md</code> (quy tắc đã chốt và câu hỏi còn mở). Chỉ cần nói việc cần làm, ví dụ: "Sửa giá tour Beach theo bảng mới".</li>
+      <li>Sửa xong, Claude commit vào kho và cập nhật PDF lên trang này.</li>
     </ol>
-    <div class="prompt" id="prompt">Khôi phục dự án tour-proposals từ artifact [dán link trang này]: đọc file manifest.json rồi tải mọi file trong danh sách về thư mục làm việc, giữ nguyên đường dẫn. Đọc CLAUDE.md và làm việc theo đúng các quy tắc trong đó. Khi sửa xong, dựng lại PDF và đăng lại các file đã đổi lên chính artifact này (giữ nguyên đường dẫn).</div>
+    <div class="prompt" id="prompt">Làm việc theo CLAUDE.md của kho này. Việc cần làm: [mô tả]. Sửa xong thì dựng lại PDF, commit và push lên nhánh main, rồi đăng lại các PDF đã đổi lên trang https://claude.ai/artifact/N1zYE1QCH5228ogt5jSRag.</div>
     <button class="copy" id="copy" type="button">Sao chép đoạn này</button>
-    <p class="lead">Người làm tiếp cần quyền chỉnh sửa trang này (chủ trang chia sẻ với quyền Editor) thì mới cập nhật lại được.</p>
+    <p class="lead">Người làm tiếp cần được mời vào kho GitHub, và có quyền Editor trên trang này để cập nhật PDF. Nếu chưa vào được GitHub, vẫn khôi phục được dự án từ trang này qua file <code>manifest.json</code>.</p>
   </section>
 
   <section>

@@ -2,6 +2,10 @@
 
 Mỗi tour là một file PDF A4, dùng để pitch cho đối tác. File được dựng từ nội dung trong `tours/<key>/data.py`, theo một mẫu thiết kế dùng chung trong `kit/`.
 
+## Nơi lưu
+- **Bản chính: kho GitHub `thuyvu298/tour-proposals-365`** (nhánh `main`). Mọi chỉnh sửa commit và push vào đây.
+- Trang claude.ai "365 Travel Tour Proposals" (https://claude.ai/artifact/N1zYE1QCH5228ogt5jSRag) là nơi team xem và tải PDF. Sau khi sửa PDF, đăng lại các file đã đổi lên trang này (`library.html` là trang chính, giữ nguyên đường dẫn `output/...`, cập nhật `manifest.json`).
+
 ## Cấu trúc
 ```
 kit/            mẫu dùng chung: build.py (dựng PDF), style.css, render.js, fonts/, assets/logo.png, prep.py
