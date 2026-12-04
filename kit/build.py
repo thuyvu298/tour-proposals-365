@@ -14,6 +14,10 @@ D = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(D)
 TOUR, DAYS, STAYS, PRICES, HOTELS = D.TOUR, D.DAYS, D.STAYS, D.PRICES, D.HOTELS
 COMPANY = D.COMPANY
+# Price currency. Defaults to GBP so tours that do not set it render exactly as before;
+# a tour quoted in another currency sets CURRENCY_SYMBOL / CURRENCY_CODE in its data.py.
+CUR_SYM = getattr(D, "CURRENCY_SYMBOL", "£")
+CUR_CODE = getattr(D, "CURRENCY_CODE", "GBP")
 
 H = html.escape
 MEAL = {"B": "Breakfast", "L": "Lunch", "D": "Dinner", "Br": "Brunch"}
@@ -49,7 +53,7 @@ def meals_label(m):
 
 
 def money(v):
-    return f"£{v:,}"
+    return f"{CUR_SYM}{v:,}"
 
 
 def plural(n, w):
@@ -144,7 +148,7 @@ glance = section("Trip at a glance", f'''
   <h3 class="sub">Where you stay · {total_n} nights</h3>
   <div class="bar" style="grid-template-columns:repeat({len(STAYS)},1fr)">{"".join(f'<div><b>{H(s)}</b><span>{n}N · Day {r}</span></div>' for s, n, r in STAYS)}</div>
   <div class="pricebox">
-    <div><small>Price from</small><b>{money(lowest[0])}</b><span>per person, net in GBP</span></div>
+    <div><small>Price from</small><b>{money(lowest[0])}</b><span>per person, net in {CUR_CODE}</span></div>
     <p>Based on {H(lowest[1])}, {D.GROUPS[lowest[2]]} travellers, {H(lowest[3]["validity"])}.
        Rates for {D.GROUPS[0]} traveller{"" if D.GROUPS[0] == "1" else "s"} start at {money(lowest_for_2)} per person. Full price grid on the Price page.</p>
   </div>''')

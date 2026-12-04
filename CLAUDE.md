@@ -13,7 +13,9 @@ maptool/        fixmap.py + cc.py: xoá / vẽ lại nét đứt trên bản đ�
 tours/<key>/    data.py (toàn bộ nội dung tour), img/ (ảnh), src/orig.md (nội dung file .docx gốc), REPORT.md (nếu có)
 output/         PDF hoàn chỉnh – đây là file gửi đối tác
 ```
-Các tour hiện có (key → file): taste, classic, heritage, beach, family, active, ichl (Indochina Highlights), discovery (Indochina Discovery), deep (Deep in Indochina).
+Các tour hiện có (key → file): taste, classic, heritage, beach, family, active, ichl (Indochina Highlights), discovery (Indochina Discovery), deep (Deep in Indochina), vncam (Vietnam & Cambodia).
+
+Tiền tệ: mặc định GBP. Tour nào báo giá bằng tiền khác thì đặt `CURRENCY_SYMBOL`, `CURRENCY_CODE` và `PRICE_NOTE` trong `data.py` (ví dụ vncam dùng USD). Không tự quy đổi.
 
 ## Dựng lại một tour
 ```bash
@@ -42,6 +44,8 @@ python3 kit/build.py tours/<key>        # -> output/<TOUR["file"]>.pdf
 - **active:** 3★ mùa 2 cao hơn mùa 1 (£1,687 so với £1,682). Ảnh Ngày 8 có phải Hang Tiên không. Ngày 13 có 2 ảnh kayak giống nhau.
 - **ichl:** Ngày 3 làng nổi Chong Khneas hay Kampong Phluk.
 - **discovery:** "Victory → Independence Monument" (Ngày 2), nhờ kiểm tra lại. Có khôi phục chữ "open-air" (Russian Market) không. Cách viết "Psah Tuol Thom Pong". Hội An 3★ "Palace Suite".
+- **vncam:** Ngày 2 cần chốt lịch tối với bên motorbike (ghi chú nội bộ đã gỡ). Ngày 6 (Đà Nẵng) và 7 (Bà Nà) chưa có ảnh. "Da Nang Han River Hotel" nhưng web songhanhotel.com.vn. Hilton Da Nang chưa có link. Hội An 3★ "Palace Suite". Ngày 15 làng nổi nào. Bản đồ dựng bằng `maptool/vncam_map.py` từ nền bản đồ discovery. Ảnh lấy lại từ thư viện các tour khác (t*/f*/d* = taste/family/discovery).
+- **discovery (ảnh):** img16 (Angkor Wat, Ngày 4) có watermark "Unsplash+", nên thay.
 - **deep:**
   - Hạng giá (4★/5★/5★ luxury) so với hạng khách sạn (3★/4★/5★).
   - Giá nhóm 7–9 cao hơn nhóm 5–6.
