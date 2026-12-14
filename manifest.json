@@ -58,10 +58,6 @@
 "bytes": 124292
 },
 {
-"path": "kit/fonts/f.css",
-"bytes": 2195
-},
-{
 "path": "kit/fonts/fonts.css",
 "bytes": 923
 },
@@ -94,10 +90,6 @@
 "bytes": 24688
 },
 {
-"path": "tours/active/src/orig.md",
-"bytes": 34920
-},
-{
 "path": "tours/beach/REPORT.md",
 "bytes": 4152
 },
@@ -106,64 +98,32 @@
 "bytes": 19329
 },
 {
-"path": "tours/beach/src/orig.md",
-"bytes": 27729
-},
-{
 "path": "tours/classic/data.py",
 "bytes": 23827
-},
-{
-"path": "tours/classic/src/orig.md",
-"bytes": 31897
 },
 {
 "path": "tours/deep/data.py",
 "bytes": 33168
 },
 {
-"path": "tours/deep/src/orig.md",
-"bytes": 57308
-},
-{
 "path": "tours/discovery/data.py",
 "bytes": 28263
-},
-{
-"path": "tours/discovery/src/orig.md",
-"bytes": 42033
 },
 {
 "path": "tours/family/data.py",
 "bytes": 17370
 },
 {
-"path": "tours/family/src/orig.md",
-"bytes": 22359
-},
-{
 "path": "tours/heritage/data.py",
 "bytes": 25776
-},
-{
-"path": "tours/heritage/src/orig.md",
-"bytes": 33512
 },
 {
 "path": "tours/ichl/data.py",
 "bytes": 16793
 },
 {
-"path": "tours/ichl/src/orig.md",
-"bytes": 23225
-},
-{
 "path": "tours/taste/data.py",
 "bytes": 25978
-},
-{
-"path": "tours/taste/src/orig.md",
-"bytes": 33366
 },
 {
 "path": "maptool/vncam_map.py",
@@ -176,10 +136,6 @@
 {
 "path": "tours/vncam/data.py",
 "bytes": 23820
-},
-{
-"path": "tours/vncam/src/orig.md",
-"bytes": 27685
 },
 {
 "path": "output/Vietnam-and-Cambodia-15D14N.pdf",
@@ -2082,5 +2038,5 @@
 "bytes": 2482317
 }
 ],
-"note": ".gitignore is not stored; recreate it from CLAUDE.md conventions (ignore tours/*/_opt/, tours/*/cover.*, tours/*/body.*, __pycache__/)."
+"note": ".gitignore is not stored; recreate it from CLAUDE.md conventions (ignore tours/*/_opt/, tours/*/cover.*, tours/*/body.*, __pycache__/). Full project (including tours/*/src/orig.md) lives in GitHub thuyvu298/tour-proposals-365; this page holds what is needed to view, download and rebuild."
 }
