@@ -26,6 +26,15 @@ python3 kit/build.py tours/<key>        # -> output/<TOUR["file"]>.pdf
 - Sửa nội dung thì sửa `data.py`. Sửa thiết kế thì sửa `kit/`, sau đó **dựng lại tất cả tour** và so chữ trước/sau (`pdftotext` + `diff`) để chắc không tour nào bị ảnh hưởng ngoài ý muốn.
 - Tour mới từ file .docx: `pandoc orig.docx -t markdown --wrap=none --extract-media=. -o orig.md` trong `tours/<key>/src/`, rồi `python3 -I kit/prep.py tours/<key>` (chuyển ảnh, dò ảnh trùng), rồi viết `data.py` theo đúng cấu trúc của `tours/taste/data.py`.
 
+## Bản Word (.docx)
+```bash
+python3 kit/build_docx.py tours/<key>   # -> output/word/<TOUR["file"]>.docx
+```
+- Cùng nội dung với PDF: cả `build.py` và `build_docx.py` đọc `data.py` qua `kit/common.py`. Sửa nội dung một lần rồi dựng lại cả PDF lẫn Word.
+- Font được **nhúng vào file** (Montserrat, Montserrat ExtraBold, Roboto, cùng font ký hiệu `TourSymbols.ttf` chứa ★ → ⇄ ✓ ✕ mà font thương hiệu không có), nên mở trên máy không cài font vẫn đúng format. Không đổi font trong Word sang font chưa nhúng.
+- Dải điểm đến làm bằng đoạn văn tô nền (không dùng bảng), để Word, LibreOffice và Google Docs đều giữ nó đi liền với nội dung ngày.
+- Kiểm tra sau khi dựng: `soffice --headless --convert-to pdf <file>.docx` rồi `pdffonts`. Chỉ được thấy Montserrat, Roboto, TourSymbols.
+
 ## Quy tắc đã chốt với người dùng (bắt buộc)
 1. **Không chắc thì không sửa.** Giữ nguyên chữ gốc và đưa vào báo cáo. Chỉ sửa khi kiểm chứng được bằng 2 nguồn độc lập, hoặc khi chính tài liệu tự mâu thuẫn. Mỗi chỗ sửa về số liệu/thông tin phải ghi kèm căn cứ.
 2. **Báo cáo sau mỗi tour** (tiếng Việt): (a) chính tả/ngữ pháp, (b) số liệu/thông tin + căn cứ, (c) ảnh đã thay (ngày, cũ → mới, lý do), (d) nội dung thêm mới cần kiểm tra, (e) điểm nghi ngờ chưa sửa.

@@ -3,3 +3,4 @@ tours/*/_opt/
 tours/*/cover.*
 tours/*/body.*
 __pycache__/
+tours/*/_docx/

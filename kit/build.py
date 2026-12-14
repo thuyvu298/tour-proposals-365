@@ -4,23 +4,21 @@ Usage:  python3 kit/build.py tours/<key>            -> output/<TOUR["file"]>.pdf
 The tour folder holds data.py (content) and img/ (photos). Layout lives in this kit.
 Photo refs in data.py: an int N means img/imgN.jpg (from the original .docx); a str means img/<str>.
 """
-import html, importlib.util, itertools, json, subprocess, sys
+import html, itertools, subprocess, sys
 from pathlib import Path
 
 KIT = Path(__file__).parent.resolve()
 TDIR = Path(sys.argv[1]).resolve()
-spec = importlib.util.spec_from_file_location("data", TDIR / "data.py")
-D = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(D)
+sys.path.insert(0, str(KIT))
+import common
+from common import meal_codes, meals_label, plural
+
+D = common.load(TDIR)
 TOUR, DAYS, STAYS, PRICES, HOTELS = D.TOUR, D.DAYS, D.STAYS, D.PRICES, D.HOTELS
 COMPANY = D.COMPANY
-# Price currency. Defaults to GBP so tours that do not set it render exactly as before;
-# a tour quoted in another currency sets CURRENCY_SYMBOL / CURRENCY_CODE in its data.py.
-CUR_SYM = getattr(D, "CURRENCY_SYMBOL", "£")
-CUR_CODE = getattr(D, "CURRENCY_CODE", "GBP")
+CUR_CODE = D.CUR_CODE
 
 H = html.escape
-MEAL = {"B": "Breakfast", "L": "Lunch", "D": "Dinner", "Br": "Brunch"}
 
 
 from PIL import Image
@@ -44,25 +42,11 @@ def src(ref, width=560):
     return out.as_uri()
 
 
-def meal_codes(m):
-    return m.split(",") if "," in m else list(m)
-
-
-def meals_label(m):
-    return " · ".join(MEAL[c] for c in meal_codes(m)) or "No meals"
-
-
 def money(v):
-    return f"{CUR_SYM}{v:,}"
+    return common.money(D, v)
 
 
-def plural(n, w):
-    return f'{n} {w}{"s" if n != 1 else ""}'
-
-
-meal_count = {k: sum(meal_codes(d["meals"]).count(k) for d in DAYS) for k in "BLD"}
-lowest = min((p, r[0], i, s) for s in PRICES for r in s["rows"] for i, p in enumerate(r[1]))
-lowest_for_2 = min(r[1][0] for s in PRICES for r in s["rows"])
+meal_count, lowest, lowest_for_2 = D.meal_count, D.lowest, D.lowest_for_2
 CATS = D.HOTEL_CATS          # [(short label, column title)], e.g. [("3★", "First Class 3★"), ...]
 
 
@@ -96,7 +80,7 @@ def day_block(d, head=""):
 
 
 def hotels_for(stay):
-    return next((h for c, _, h in HOTELS if c == stay or c.startswith(stay) or stay.startswith(c)), None)
+    return common.hotels_for(D, stay)
 
 
 def stay_header(name):
@@ -231,7 +215,7 @@ page = lambda body: f'<!doctype html><html><head><meta charset="utf-8"><style>{f
 # ---------------------------------------------------------------- render
 from pypdf import PdfWriter
 
-name = TOUR.get("name", f'{TOUR["title_small"]} {TOUR["title_big"]}')
+name = D.NAME
 footer = f'{name} · {TOUR["duration"]} · 365 Travel'
 subprocess.run(["node", str(KIT / "render.js"), str(TDIR), footer], check=True)
 w = PdfWriter()

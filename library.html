@@ -31,6 +31,8 @@ p{margin:0}
 .info{min-width:0;display:grid;gap:4px}
 button.dl{font:600 13px/1 var(--display);background:var(--amber);color:var(--amber-ink);border:0;border-radius:6px;padding:11px 16px;cursor:pointer;white-space:nowrap}
 button.dl:hover{filter:brightness(.95)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+button.dl.alt{background:transparent;color:var(--brand-ink);border:1.5px solid var(--brand)}
 button.dl:focus-visible,button.copy:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 button.dl[disabled]{opacity:.55;cursor:default}
 .status{font-size:12px;color:var(--muted);min-height:1em;grid-column:1/-1}
@@ -44,7 +46,7 @@ button.copy{justify-self:start;font:600 13px/1 var(--display);background:transpa
 .q span{font-size:14px;color:var(--muted)}
 .qs{display:grid;gap:14px}
 .done{color:var(--ok);font-weight:500}
-@media (max-width:560px){.tour{grid-template-columns:1fr}.tour button.dl{justify-self:start}}
+@media (max-width:560px){.tour{grid-template-columns:1fr}.tour .btns{justify-self:start}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -52,11 +54,11 @@ button.copy{justify-self:start;font:600 13px/1 var(--display);background:transpa
   <header>
     <div class="eyebrow">365 Travel · Tour proposals for trade partners</div>
     <h1>Thư viện bản trình bày tour</h1>
-    <p class="lead">10 tour đã chuyển sang format trình bày mới, đã soát chính tả, số liệu và ảnh. Mỗi file PDF dưới 3,5 MB, gửi email được. Trang này cũng lưu toàn bộ dự án để người trong team mở phiên Claude mới và làm tiếp.</p>
+    <p class="lead">10 tour đã chuyển sang format trình bày mới, đã soát chính tả, số liệu và ảnh. Mỗi tour có bản PDF (dưới 3,5 MB, gửi email được) và bản Word chỉnh sửa được, đã nhúng sẵn font thương hiệu nên mở trên máy nào cũng không vỡ format. Trang này cũng lưu toàn bộ dự án để người trong team mở phiên Claude mới và làm tiếp.</p>
   </header>
 
   <section>
-    <h2>Tải PDF</h2>
+    <h2>Tải PDF / Word</h2>
     <div class="tours" id="tours"></div>
   </section>
 
@@ -111,31 +113,38 @@ const rows = TOURS.map(t => {
   [t.duration, t.pages + " trang", String(t.mb).replace(".", ",") + " MB"].forEach(x => { const s = document.createElement("span"); s.textContent = x; meta.append(s); });
   const route = document.createElement("div"); route.className = "route"; route.textContent = t.route;
   info.append(h, meta, route);
-  const btn = document.createElement("button"); btn.className = "dl"; btn.type = "button"; btn.textContent = "Tải PDF"; btn.disabled = true;
+  const mk = label => { const b = document.createElement("button"); b.className = "dl"; b.type = "button"; b.textContent = label; b.disabled = true; return b; };
+  const pdf = mk("Tải PDF"), word = mk("Tải Word");
+  word.classList.add("alt");
+  const btns = document.createElement("div"); btns.className = "btns"; btns.append(pdf, word);
   const status = document.createElement("div"); status.className = "status"; status.setAttribute("aria-live", "polite");
-  row.append(info, btn, status); list.append(row);
-  return {t, btn, status};
+  row.append(info, btns, status); list.append(row);
+  return {t, pdf, word, status};
 });
 
 (async () => {
   const downloads = await window.claude?.use?.("downloads");
-  rows.forEach(({t, btn, status}) => {
+  rows.forEach(({t, pdf, word, status}) => {
     if (!downloads) { status.textContent = "Mở trang này trên claude.ai để tải file."; return; }
-    btn.disabled = false;
-    btn.addEventListener("click", async () => {
-      btn.disabled = true; status.textContent = "Đang chuẩn bị file…";
-      try {
-        const res = await fetch("output/" + t.file);
-        if (!res.ok) throw new Error("fetch");
-        const data = await res.blob();
-        await downloads.save({filename: t.file, data});
-        status.textContent = "Đã lưu " + t.file; status.classList.add("done");
-      } catch (e) {
-        const code = e && e.code;
-        status.classList.remove("done");
-        status.textContent = code === "declined" ? "Đã huỷ tải." : code === "rate_limited" ? "Đang có một lượt tải khác, thử lại sau giây lát." : code === "host_unavailable" ? "Ứng dụng này không lưu được file. Hãy mở trang trên trình duyệt máy tính." : "Không tải được file. Hãy thử lại.";
-      } finally { btn.disabled = false; }
-    });
+    const docx = t.file.replace(/\.pdf$/, ".docx");
+    const wire = (btn, path, filename) => {
+      btn.disabled = false;
+      btn.addEventListener("click", async () => {
+        btn.disabled = true; status.classList.remove("done"); status.textContent = "Đang chuẩn bị file…";
+        try {
+          const res = await fetch(path);
+          if (!res.ok) throw new Error("fetch");
+          const data = await res.blob();
+          await downloads.save({filename, data});
+          status.textContent = "Đã lưu " + filename; status.classList.add("done");
+        } catch (e) {
+          const code = e && e.code;
+          status.textContent = code === "declined" ? "Đã huỷ tải." : code === "rate_limited" ? "Đang có một lượt tải khác, thử lại sau giây lát." : code === "host_unavailable" ? "Ứng dụng này không lưu được file. Hãy mở trang trên trình duyệt máy tính." : "Không tải được file. Hãy thử lại.";
+        } finally { btn.disabled = false; }
+      });
+    };
+    wire(pdf, "output/" + t.file, t.file);
+    wire(word, "output/word/" + docx, docx);
   });
 })();
 

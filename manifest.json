@@ -3,7 +3,7 @@
 "files": [
 {
 "path": "CLAUDE.md",
-"bytes": 5534
+"bytes": 8051
 },
 {
 "path": "README.md",
@@ -11,7 +11,7 @@
 },
 {
 "path": "library.html",
-"bytes": 11913
+"bytes": 13385
 },
 {
 "path": "kit/assets/logo.png",
@@ -19,7 +19,7 @@
 },
 {
 "path": "kit/build.py",
-"bytes": 12534
+"bytes": 11655
 },
 {
 "path": "kit/fonts/Montserrat-500.ttf",
@@ -183,45 +183,144 @@
 },
 {
 "path": "output/Vietnam-and-Cambodia-15D14N.pdf",
-"bytes": 2280725
+"bytes": 2264302
 },
 {
 "path": "tours/vncam/img/route_map.png",
 "bytes": 238340
 },
-{"path": "tours/vncam/img/d13.jpg", "bytes": 122180},
-{"path": "tours/vncam/img/d17.jpg", "bytes": 205792},
-{"path": "tours/vncam/img/d18.jpg", "bytes": 243017},
-{"path": "tours/vncam/img/d19.jpg", "bytes": 149070},
-{"path": "tours/vncam/img/d20.jpg", "bytes": 154227},
-{"path": "tours/vncam/img/d21.jpg", "bytes": 209715},
-{"path": "tours/vncam/img/d41.jpg", "bytes": 126300},
-{"path": "tours/vncam/img/d49.jpg", "bytes": 225051},
-{"path": "tours/vncam/img/d50.jpg", "bytes": 146005},
-{"path": "tours/vncam/img/d54.jpg", "bytes": 113690},
-{"path": "tours/vncam/img/d55.jpg", "bytes": 154839},
-{"path": "tours/vncam/img/d59.jpg", "bytes": 112695},
-{"path": "tours/vncam/img/d60.jpg", "bytes": 212786},
-{"path": "tours/vncam/img/f10.jpg", "bytes": 186283},
-{"path": "tours/vncam/img/f15.jpg", "bytes": 238808},
-{"path": "tours/vncam/img/f19.jpg", "bytes": 117089},
-{"path": "tours/vncam/img/f21.jpg", "bytes": 234047},
-{"path": "tours/vncam/img/f22.jpg", "bytes": 205295},
-{"path": "tours/vncam/img/f23.jpg", "bytes": 150660},
-{"path": "tours/vncam/img/f32.jpg", "bytes": 214608},
-{"path": "tours/vncam/img/f33.jpg", "bytes": 213465},
-{"path": "tours/vncam/img/f7.jpg", "bytes": 308274},
-{"path": "tours/vncam/img/f9.jpg", "bytes": 133701},
-{"path": "tours/vncam/img/saigon_post_office.jpg", "bytes": 182374},
-{"path": "tours/vncam/img/t13.jpg", "bytes": 200253},
-{"path": "tours/vncam/img/t16.jpg", "bytes": 246085},
-{"path": "tours/vncam/img/t18.jpg", "bytes": 155275},
-{"path": "tours/vncam/img/t19.jpg", "bytes": 126575},
-{"path": "tours/vncam/img/t20.jpg", "bytes": 197591},
-{"path": "tours/vncam/img/t21.jpg", "bytes": 124963},
-{"path": "tours/vncam/img/t24.jpg", "bytes": 186615},
-{"path": "tours/vncam/img/t29.jpg", "bytes": 158679},
-{"path": "tours/vncam/img/t40.jpg", "bytes": 63454},
+{
+"path": "tours/vncam/img/d13.jpg",
+"bytes": 122180
+},
+{
+"path": "tours/vncam/img/d17.jpg",
+"bytes": 205792
+},
+{
+"path": "tours/vncam/img/d18.jpg",
+"bytes": 243017
+},
+{
+"path": "tours/vncam/img/d19.jpg",
+"bytes": 149070
+},
+{
+"path": "tours/vncam/img/d20.jpg",
+"bytes": 154227
+},
+{
+"path": "tours/vncam/img/d21.jpg",
+"bytes": 209715
+},
+{
+"path": "tours/vncam/img/d41.jpg",
+"bytes": 126300
+},
+{
+"path": "tours/vncam/img/d49.jpg",
+"bytes": 225051
+},
+{
+"path": "tours/vncam/img/d50.jpg",
+"bytes": 146005
+},
+{
+"path": "tours/vncam/img/d54.jpg",
+"bytes": 113690
+},
+{
+"path": "tours/vncam/img/d55.jpg",
+"bytes": 154839
+},
+{
+"path": "tours/vncam/img/d59.jpg",
+"bytes": 112695
+},
+{
+"path": "tours/vncam/img/d60.jpg",
+"bytes": 212786
+},
+{
+"path": "tours/vncam/img/f10.jpg",
+"bytes": 186283
+},
+{
+"path": "tours/vncam/img/f15.jpg",
+"bytes": 238808
+},
+{
+"path": "tours/vncam/img/f19.jpg",
+"bytes": 117089
+},
+{
+"path": "tours/vncam/img/f21.jpg",
+"bytes": 234047
+},
+{
+"path": "tours/vncam/img/f22.jpg",
+"bytes": 205295
+},
+{
+"path": "tours/vncam/img/f23.jpg",
+"bytes": 150660
+},
+{
+"path": "tours/vncam/img/f32.jpg",
+"bytes": 214608
+},
+{
+"path": "tours/vncam/img/f33.jpg",
+"bytes": 213465
+},
+{
+"path": "tours/vncam/img/f7.jpg",
+"bytes": 308274
+},
+{
+"path": "tours/vncam/img/f9.jpg",
+"bytes": 133701
+},
+{
+"path": "tours/vncam/img/saigon_post_office.jpg",
+"bytes": 182374
+},
+{
+"path": "tours/vncam/img/t13.jpg",
+"bytes": 200253
+},
+{
+"path": "tours/vncam/img/t16.jpg",
+"bytes": 246085
+},
+{
+"path": "tours/vncam/img/t18.jpg",
+"bytes": 155275
+},
+{
+"path": "tours/vncam/img/t19.jpg",
+"bytes": 126575
+},
+{
+"path": "tours/vncam/img/t20.jpg",
+"bytes": 197591
+},
+{
+"path": "tours/vncam/img/t21.jpg",
+"bytes": 124963
+},
+{
+"path": "tours/vncam/img/t24.jpg",
+"bytes": 186615
+},
+{
+"path": "tours/vncam/img/t29.jpg",
+"bytes": 158679
+},
+{
+"path": "tours/vncam/img/t40.jpg",
+"bytes": 63454
+},
 {
 "path": "output/A-Taste-of-Vietnam-18D17N.pdf",
 "bytes": 3126802
@@ -1925,6 +2024,62 @@
 {
 "path": "tours/taste/img/img9.jpg",
 "bytes": 281530
+},
+{
+"path": "kit/common.py",
+"bytes": 2193
+},
+{
+"path": "kit/build_docx.py",
+"bytes": 33934
+},
+{
+"path": "kit/fonts/Montserrat-400.ttf",
+"bytes": 180068
+},
+{
+"path": "kit/fonts/TourSymbols.ttf",
+"bytes": 14520
+},
+{
+"path": "output/word/A-Taste-of-Vietnam-18D17N.docx",
+"bytes": 3184349
+},
+{
+"path": "output/word/Deep-in-Indochina-19D18N.docx",
+"bytes": 3429980
+},
+{
+"path": "output/word/Indochina-Discovery-19D18N.docx",
+"bytes": 3323318
+},
+{
+"path": "output/word/Indochina-Highlights-11D10N.docx",
+"bytes": 2382740
+},
+{
+"path": "output/word/Vietnam-Active-16D15N.docx",
+"bytes": 2673782
+},
+{
+"path": "output/word/Vietnam-Beach-Holidays-14D13N.docx",
+"bytes": 2608670
+},
+{
+"path": "output/word/Vietnam-Classic-15D14N.docx",
+"bytes": 2925811
+},
+{
+"path": "output/word/Vietnam-Family-Fun-12D11N.docx",
+"bytes": 2525381
+},
+{
+"path": "output/word/Vietnam-Through-Local-Hands-Heritage-Journey-14D13N.docx",
+"bytes": 2723734
+},
+{
+"path": "output/word/Vietnam-and-Cambodia-15D14N.docx",
+"bytes": 2482317
 }
 ],
 "note": ".gitignore is not stored; recreate it from CLAUDE.md conventions (ignore tours/*/_opt/, tours/*/cover.*, tours/*/body.*, __pycache__/)."
