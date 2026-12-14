@@ -100,7 +100,7 @@ const TOURS = [
   {name:"Vietnam Family Fun", duration:"12 days / 11 nights", route:"Hanoi – Ninh Binh – Hoi An – Ho Chi Minh City – Vinh Long", file:"Vietnam-Family-Fun-12D11N.pdf", pages:11, mb:2.3},
   {name:"Indochina Highlights", duration:"11 days / 10 nights", route:"Siem Reap – Luang Prabang – Hanoi – Lan Ha Bay", file:"Indochina-Highlights-11D10N.pdf", pages:11, mb:2.2},
   {name:"Indochina Discovery – Cambodia, Laos & Vietnam", duration:"19 days / 18 nights", route:"Phnom Penh – Siem Reap – Luang Prabang – Hanoi – Lan Ha Bay – Hue – Hoi An – Ho Chi Minh City – Mekong Delta", file:"Indochina-Discovery-19D18N.pdf", pages:16, mb:3.3},
-  {name:"Vietnam & Cambodia", duration:"15 days / 14 nights", route:"Hanoi – Ninh Binh – Ha Long & Lan Ha Bay – Da Nang – Hoi An – Ho Chi Minh City – Mekong Delta – Siem Reap", file:"Vietnam-and-Cambodia-15D14N.pdf", pages:14, mb:2.2},
+  {name:"Vietnam & Cambodia", duration:"15 days / 14 nights", route:"Hanoi – Ninh Binh – Ha Long & Lan Ha Bay – Da Nang – Hoi An – Ho Chi Minh City – Mekong Delta – Siem Reap", file:"Vietnam-and-Cambodia-15D14N.pdf", pages:14, mb:3.1},
   {name:"Deep in Indochina", duration:"19 days / 18 nights", route:"Bangkok – Phitsanulok – Lampang – Chiang Mai – Hanoi – Ha Long Bay – Hoi An – Ho Chi Minh City – Ben Tre – Phnom Penh – Siem Reap", file:"Deep-in-Indochina-19D18N.pdf", pages:17, mb:3.4},
 ];
 
@@ -127,14 +127,17 @@ const rows = TOURS.map(t => {
   rows.forEach(({t, pdf, word, status}) => {
     if (!downloads) { status.textContent = "Mở trang này trên claude.ai để tải file."; return; }
     const docx = t.file.replace(/\.pdf$/, ".docx");
-    const wire = (btn, path, filename) => {
+    const wire = (btn, path, filename, b64type) => {
       btn.disabled = false;
       btn.addEventListener("click", async () => {
         btn.disabled = true; status.classList.remove("done"); status.textContent = "Đang chuẩn bị file…";
         try {
           const res = await fetch(path);
           if (!res.ok) throw new Error("fetch");
-          const data = await res.blob();
+          // Word files are stored as base64 text (the page host serves no .docx); decode back to the exact file
+          const data = b64type
+            ? new Blob([Uint8Array.from(atob((await res.text()).trim()), c => c.charCodeAt(0))], {type: b64type})
+            : await res.blob();
           await downloads.save({filename, data});
           status.textContent = "Đã lưu " + filename; status.classList.add("done");
         } catch (e) {
@@ -144,7 +147,7 @@ const rows = TOURS.map(t => {
       });
     };
     wire(pdf, "output/" + t.file, t.file);
-    wire(word, "output/word/" + docx, docx);
+    wire(word, "output/word-web/" + docx + ".b64.txt", docx, "application/vnd.openxmlformats-officedocument.wordprocessingml.document");
   });
 })();
 

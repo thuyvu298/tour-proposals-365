@@ -4,3 +4,4 @@ tours/*/cover.*
 tours/*/body.*
 __pycache__/
 tours/*/_docx/
+output/word-web/

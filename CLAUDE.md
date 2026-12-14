@@ -34,6 +34,7 @@ python3 kit/build_docx.py tours/<key>   # -> output/word/<TOUR["file"]>.docx
 - Font được **nhúng vào file** (Montserrat, Montserrat ExtraBold, Roboto, cùng font ký hiệu `TourSymbols.ttf` chứa ★ → ⇄ ✓ ✕ mà font thương hiệu không có), nên mở trên máy không cài font vẫn đúng format. Không đổi font trong Word sang font chưa nhúng.
 - Dải điểm đến làm bằng đoạn văn tô nền (không dùng bảng), để Word, LibreOffice và Google Docs đều giữ nó đi liền với nội dung ngày.
 - Kiểm tra sau khi dựng: `soffice --headless --convert-to pdf <file>.docx` rồi `pdffonts`. Chỉ được thấy Montserrat, Roboto, TourSymbols.
+- Trang lưu trữ không phục vụ file .docx, nên bản Word được đăng dưới dạng base64: `base64 -w 0 output/word/X.docx > output/word-web/X.docx.b64.txt`. Nút "Tải Word" trên trang tự giải mã lại thành .docx. Thư mục `output/word-web/` không commit vào Git.
 
 ## Quy tắc đã chốt với người dùng (bắt buộc)
 1. **Không chắc thì không sửa.** Giữ nguyên chữ gốc và đưa vào báo cáo. Chỉ sửa khi kiểm chứng được bằng 2 nguồn độc lập, hoặc khi chính tài liệu tự mâu thuẫn. Mỗi chỗ sửa về số liệu/thông tin phải ghi kèm căn cứ.
